@@ -1,5 +1,3 @@
-learning
-git diff
-gfdgfdhffyfyuyyu
-Learning GitHub pull command
-Practising Git fetch command
+
+hello from master and feature
+
